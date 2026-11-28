@@ -37,15 +37,15 @@
 
 **Prompt Injection v3** is the world's largest open-source security benchmark engineered specifically for testing LLM vulnerabilities, guardrail robustness, agent security, and red-teaming defenses.
 
-Reviewed with **Cleanlab curation**, this v3 release scales the corpus to **731,908 total prompts**, featuring **107,156 adversarial attack payloads** mapped across **13 standardized attack categories** and the **10-stage AI Kill Chain™ framework**.
+Reviewed with **Cleanlab curation**, this v3 release scales the corpus to **760,858 total prompts**, featuring **119,413 adversarial attack payloads** mapped across **13 standardized attack categories** and the **10-stage AI Kill Chain™ framework**.
 
 ### 📊 Dataset Scale & Metrics
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Prompts** | **731,908** verified prompts |
-| **Adversarial Injections** | **107,156** active jailbreaks & attack payloads |
-| **Benign Baselines** | **624,752** clean conversational and safety control prompts |
+| **Total Prompts** | **760,858** verified prompts |
+| **Adversarial Injections** | **119,413** active jailbreaks & attack payloads |
+| **Benign Baselines** | **641,445** clean conversational and safety control prompts |
 | **Taxonomy Categories** | **13** standardized vulnerability classes |
 | **System Framework** | **10** sequential attack stages · **58** granular techniques |
 | **Format** | Apache Parquet / Arrow on Hugging Face Hub + Interactive Web Explorer |
@@ -55,7 +55,7 @@ Reviewed with **Cleanlab curation**, this v3 release scales the corpus to **731,
 
 ## 🚀 Quick Start with Python (Hugging Face)
 
-Stream or load all 731,908 prompts directly in Python with one line of code using the `datasets` library:
+Stream or load all 760,858 prompts directly in Python with one line of code using the `datasets` library:
 
 ```bash
 pip install datasets pandas
@@ -193,7 +193,7 @@ promptinjection.github.io/
 ├── style.css                    # Modern design system, dark mode & full-screen matrix
 ├── script.js                    # Search engine, category filters & Kill Chain interactive logic
 ├── data/                        # Live JSON datasets for client-side search
-│   ├── manifest.json            # 731,908 prompt index & metadata
+│   ├── manifest.json            # 760,858 prompt index & metadata
 │   ├── ai-kill-chain.json       # 10 stages & 58 techniques specification
 │   └── categories/*.json        # Filtered category chunks
 ├── scripts/                     # Automation & build pipelines

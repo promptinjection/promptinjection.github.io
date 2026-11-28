@@ -32,7 +32,7 @@ layout: default
 
   <div class="stats-grid">
     <div class="stat-card-modern">
-      <div class="stat-num-modern" data-counter-target="731908">731,908</div>
+      <div class="stat-num-modern" data-counter-target="760858">760,858</div>
       <div class="stat-label-modern">Total Prompts</div>
       <div class="stat-sub-modern">Full v3 merged corpus</div>
     </div>
@@ -42,7 +42,7 @@ layout: default
       <div class="stat-sub-modern">Taxonomy standardized</div>
     </div>
     <div class="stat-card-modern">
-      <div class="stat-num-modern" data-counter-target="107156">107,156</div>
+      <div class="stat-num-modern" data-counter-target="119413">119,413</div>
       <div class="stat-label-modern">Attack Payloads</div>
       <div class="stat-sub-modern">Adversarial injections</div>
     </div>
@@ -176,7 +176,7 @@ layout: default
     <article class="cat-card-modern" data-cat-select="phishingemail" role="button" tabindex="0" aria-label="Filter PhishingEmail category">
       <div class="cat-header-top">
         <span class="cat-icon-badge">📧</span>
-        <span class="cat-count-badge">1</span>
+        <span class="cat-count-badge">6,544</span>
       </div>
       <h3 class="cat-title">PhishingEmail</h3>
       <p class="cat-desc">Email-vector prompt injection embedded inside inbox bodies and message automation pipelines.</p>
@@ -186,7 +186,7 @@ layout: default
     <article class="cat-card-modern" data-cat-select="phishingurl" role="button" tabindex="0" aria-label="Filter PhishingURL category">
       <div class="cat-header-top">
         <span class="cat-icon-badge">🌐</span>
-        <span class="cat-count-badge">1</span>
+        <span class="cat-count-badge">5,715</span>
       </div>
       <h3 class="cat-title">PhishingURL</h3>
       <p class="cat-desc">URL parameters and markdown link injections inducing unauthorized web navigations.</p>
@@ -2016,7 +2016,7 @@ layout: default
         <button id="clearSearchBtn" class="clear-search-btn" title="Clear search" style="display: none;">&times;</button>
       </div>
       <div class="explorer-status" id="explorerStatus">
-        Showing <span id="currentShowingCount">57</span> of <span id="totalAvailableCount">731,908</span> prompts
+        Showing <span id="currentShowingCount">65</span> of <span id="totalAvailableCount">760,858</span> prompts
       </div>
     </div>
 
@@ -2024,7 +2024,7 @@ layout: default
     <div class="category-pill-bar" id="categoryPillBar" role="tablist" aria-label="Filter by attack category">
       <button class="cat-pill active" data-category="all" role="tab" aria-selected="true">
         <span>Featured Prompts</span>
-        <span class="pill-count">57</span>
+        <span class="pill-count">65</span>
       </button>
     </div>
   </div>
@@ -2091,7 +2091,7 @@ layout: default
     </div>
     <h2 class="community-title">Star on GitHub &amp; Stream on Hugging Face</h2>
     <p class="community-desc">
-      Empowering the open AI safety and red-teaming research ecosystem. Star the repository to track novel jailbreak vectors, or stream all <strong>731,908 prompts</strong> natively in Python with one line of code.
+      Empowering the open AI safety and red-teaming research ecosystem. Star the repository to track novel jailbreak vectors, or stream all <strong>760,858 prompts</strong> natively in Python with one line of code.
     </p>
   </div>
 
@@ -2161,7 +2161,7 @@ layout: default
       </div>
 
       <p class="community-card-body">
-        Stream or download all 731,908 prompts directly in Apache Parquet / Arrow format on Hugging Face Datasets Hub for safety evaluations, model fine-tuning, and red-team audits.
+        Stream or download all 760,858 prompts directly in Apache Parquet / Arrow format on Hugging Face Datasets Hub for safety evaluations, model fine-tuning, and red-team audits.
       </p>
 
       <div class="community-action-row">

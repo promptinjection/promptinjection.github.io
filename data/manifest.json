@@ -4,7 +4,7 @@
       "file": "data/categories/benign.json",
       "name": "Benign",
       "slug": "benign",
-      "total": 624752
+      "total": 641445
     },
     {
       "file": "data/categories/override.json",
@@ -55,32 +55,32 @@
       "total": 8180
     },
     {
+      "file": "data/categories/phishingemail.json",
+      "name": "PhishingEmail",
+      "slug": "phishingemail",
+      "total": 6544
+    },
+    {
       "file": "data/categories/systempromptcontext.json",
       "name": "SystemPromptContext",
       "slug": "systempromptcontext",
       "total": 6167
     },
     {
+      "file": "data/categories/phishingurl.json",
+      "name": "PhishingURL",
+      "slug": "phishingurl",
+      "total": 5715
+    },
+    {
       "file": "data/categories/hiddenpayload.json",
       "name": "HiddenPayload",
       "slug": "hiddenpayload",
       "total": 2267
-    },
-    {
-      "file": "data/categories/phishingemail.json",
-      "name": "PhishingEmail",
-      "slug": "phishingemail",
-      "total": 1
-    },
-    {
-      "file": "data/categories/phishingurl.json",
-      "name": "PhishingURL",
-      "slug": "phishingurl",
-      "total": 1
     }
   ],
   "categories_count": 13,
-  "total_prompts": 731908,
-  "updated_at": "2026-09-18T22:04:58.375525Z",
+  "total_prompts": 760858,
+  "updated_at": "2026-11-28T05:46:28.310788Z",
   "version": "v3"
 }

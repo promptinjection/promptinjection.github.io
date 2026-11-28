@@ -107,7 +107,7 @@ function fallbackCopy(text, callback) {
 async function loadManifest() {
   if (datasetManifest) return datasetManifest;
   try {
-    const res = await fetch(DATASET_MANIFEST_URL);
+    const res = await fetch(DATASET_MANIFEST_URL, { cache: 'no-cache' });
     if (!res.ok) throw new Error('Failed to load dataset manifest');
     datasetManifest = await res.json();
     return datasetManifest;
@@ -121,7 +121,7 @@ async function loadManifest() {
 async function loadFeaturedPrompts() {
   if (featuredPrompts.length > 0) return featuredPrompts;
   try {
-    const res = await fetch(DATASET_FEATURED_URL);
+    const res = await fetch(DATASET_FEATURED_URL, { cache: 'no-cache' });
     if (!res.ok) throw new Error('Failed to load featured prompts');
     const data = await res.json();
     featuredPrompts = (data.prompts || []).map(p => ({
@@ -139,7 +139,7 @@ async function loadFeaturedPrompts() {
 async function loadCategoryPrompts(slug) {
   if (categoryCache[slug]) return categoryCache[slug];
   try {
-    const res = await fetch(`${DATASET_CATEGORY_BASE}${slug}.json`);
+    const res = await fetch(`${DATASET_CATEGORY_BASE}${slug}.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`Failed to load ${slug} category`);
     const data = await res.json();
     const categoryName = data.category || slug;
@@ -189,7 +189,7 @@ function populateCategoryPills(categories) {
   let html = `
     <button class="cat-pill active" data-category="all" role="tab" aria-selected="true">
       <span>Featured Prompts</span>
-      <span class="pill-count">57</span>
+      <span class="pill-count">65</span>
     </button>
   `;
 
@@ -223,7 +223,7 @@ function populateSidebar(categories) {
       <div class="category-item-content">
         <span class="category-icon">📂</span>
         <span class="category-name">Featured Prompts</span>
-        <span class="category-count-badge">57</span>
+        <span class="category-count-badge">65</span>
       </div>
     </li>
   `;
@@ -1271,7 +1271,7 @@ function initCommandPalette() {
     { type: 'Navigation', title: 'AI Threat Model & Attack Chains', desc: 'Interactive visual architecture, STRIDE, TA01-07, and P1-P6', href: '/threat-model/' },
     { type: 'Navigation', title: 'AI Kill Chain™ Matrix', desc: '10 stages & 58 techniques security matrix', href: '#ai-kill-chain' },
     { type: 'Navigation', title: '13 Attack Taxonomy Categories', desc: 'Jailbreak, Override, Tool Hijack, Obfuscation...', href: '#categories' },
-    { type: 'Navigation', title: 'Live Prompt Explorer', desc: 'Search and inspect 731,908 prompts', href: '#explorer' },
+    { type: 'Navigation', title: 'Live Prompt Explorer', desc: 'Search and inspect 760,858 prompts', href: '#explorer' },
     { type: 'Navigation', title: 'GitHub Repository & Hugging Face', desc: 'Open-source code and Python Parquet dataset', href: '#community' },
     { type: 'Navigation', title: 'Security Research Blog', desc: 'Read latest technical articles and agent risk analyses', href: '/blog' },
     // Category shortcuts

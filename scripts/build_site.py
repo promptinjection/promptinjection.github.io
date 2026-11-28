@@ -44,7 +44,7 @@ def render_site():
     html = html.replace('{{ page.title | default: site.title }}', frontmatter.get('title', 'Prompt Injection v3'))
     html = html.replace('{{ page.subtitle | default: site.subtitle }}', frontmatter.get('subtitle', 'security research dataset'))
     html = html.replace("{{ page.body_class | default: '' }}", frontmatter.get('body_class', 'vibe'))
-    html = html.replace('{% seo %}', '<meta name="description" content="731,908 prompt injection payloads across 13 attack categories for AI security and red-teaming.">')
+    html = html.replace('{% seo %}', '<meta name="description" content="760,858 prompt injection payloads across 13 attack categories for AI security and red-teaming.">')
 
     # Replace conditional blocks
     # hide_platform_selector is true

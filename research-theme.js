@@ -17,6 +17,7 @@
     const button = document.querySelector('.research-theme-toggle');
     if (button) {
       button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
       button.querySelector('.sun-icon').style.display = dark ? 'none' : '';
       button.querySelector('.moon-icon').style.display = dark ? '' : 'none';
     }
