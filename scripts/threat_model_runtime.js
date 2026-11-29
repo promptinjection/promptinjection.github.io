@@ -8,6 +8,15 @@
 (function() {
   'use strict';
 
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
   var currentSheetId = 'sheet_0';
   var currentZoom = 1;
   var panX = 0;
@@ -488,11 +497,11 @@
     return '<div class="drawer-panel">' +
       '<div class="drawer-summary-card">' +
         '<div class="threat-card-head">' +
-          '<span class="threat-id-pill">' + t.id + '</span>' +
-          '<span class="threat-badge ' + sevClass + '">' + t.severity + '</span>' +
+          '<span class="threat-id-pill">' + escapeHtml(t.id) + '</span>' +
+          '<span class="threat-badge ' + sevClass + '">' + escapeHtml(t.severity) + '</span>' +
         '</div>' +
-        '<h3 style="margin:8px 0 6px;color:#EDF5FC;">' + t.name + '</h3>' +
-        '<p>' + t.description + '</p>' +
+        '<h3 style="margin:8px 0 6px;color:#EDF5FC;">' + escapeHtml(t.name) + '</h3>' +
+        '<p>' + escapeHtml(t.description) + '</p>' +
       '</div>' +
       '<div class="drawer-meta-grid">' +
         '<div class="meta-box">' +
