@@ -525,16 +525,33 @@
     '</div>';
   }
 
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function escapeHtmlAttr(value) {
+    return escapeHtml(value);
+  }
+
   function renderBoundaryOverview(tb, threats) {
+    var safeColor = escapeHtmlAttr(tb.color);
+    var safeTitle = escapeHtml(tb.title);
+    var safeDescription = escapeHtml(tb.description);
+
     var html = '<div class="drawer-panel">' +
       '<div class="drawer-summary-card">' +
-        '<h4 style="color:' + tb.color + '">' + tb.title + '</h4>' +
-        '<p>' + tb.description + '</p>' +
+        '<h4 style="color:' + safeColor + '">' + safeTitle + '</h4>' +
+        '<p>' + safeDescription + '</p>' +
       '</div>' +
       '<div class="drawer-section-title">Enclave Assets &amp; Entry Points</div>' +
       '<ul class="drawer-invariants-list">';
     (tb.assets || []).forEach(function(a) {
-      html += '<li>' + a + '</li>';
+      html += '<li>' + escapeHtml(a) + '</li>';
     });
     html += '</ul>' +
       '<div class="drawer-section-title">Associated Threats (' + threats.length + ')</div>' +
